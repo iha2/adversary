@@ -1,0 +1,18 @@
+{
+  "name": "adversary",
+  "description": "adversary: hold a PR to its plan",
+  "owner": {
+    "name": "Iheatu Chris Wogu"
+  },
+  "plugins": [
+    {
+      "name": "adversary",
+      "description": "Holds a PR to its ticket, superlite plan or spec: audits the diff adversarially, acts on review-only comments, pushes fixes, and watches until merge",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Iheatu Chris Wogu"
+      }
+    }
+  ]
+}

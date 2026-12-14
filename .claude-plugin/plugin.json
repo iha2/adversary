@@ -1,0 +1,10 @@
+{
+  "name": "adversary",
+  "description": "Holds a PR to its ticket, superlite plan or spec: audits the diff adversarially, acts on review-only comments, pushes fixes, and watches until merge",
+  "version": "0.1.0",
+  "author": {
+    "name": "Iheatu Chris Wogu"
+  },
+  "license": "MIT",
+  "keywords": ["pull-request", "review", "superlite", "contract", "copilot"]
+}
